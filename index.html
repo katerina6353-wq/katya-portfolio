@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Портфолио Екатерины Хориной. Проекты мобильных интерфейсов.">
+<meta name="theme-color" content="#111313">
+<title>Екатерина Хорина — Портфолио</title>
+<link rel="stylesheet" href="style.css?v=portrait-contact-3">
+<script src="app.js?v=case-names-1" defer></script>
+</head>
+<body>
+<main id="top">
+<svg class="screen-optics" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <clipPath id="screen-curve" clipPathUnits="objectBoundingBox">
+      <path d="M .055,.019 Q .5,-.012 .945,.019 Q .987,.022 .994,.083 Q 1.006,.5 .994,.917 Q .987,.978 .945,.981 Q .5,1.012 .055,.981 Q .013,.978 .006,.917 Q -.006,.5 .006,.083 Q .013,.022 .055,.019 Z"/>
+    </clipPath>
+  </defs>
+</svg>
+<section class="exhibit" aria-label="Интерактивная выставка">
+  <div class="viewport" id="viewport" tabindex="0" aria-label="Полотно проектов. Стрелки перемещают полотно.">
+    <div class="board" id="board">
+      <div class="portrait-scene">
+        <img class="exhibit-photo" src="assets/hero-khorina-contact.png" alt="Привет, меня зовут Катя. Продуктовый дизайнер." width="640" height="480" fetchpriority="high" draggable="false">
+        <a class="portrait-contact" href="https://t.me/peu_profonde" target="_blank" rel="noopener noreferrer" aria-label="CONTACT — написать в Telegram">CONTACT</a>
+      </div>
+      <div class="intro" hidden>
+        <div class="intro-copy">
+        <p class="eyebrow">Портфолио · продуктовый дизайн</p>
+        <h1>Екатерина<br>Хорина</h1>
+        <p class="lead">Четыре проекта о том, как мы общаемся, заказываем еду, тренируемся и управляем домом.</p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="board-footer">
+    <p id="gesture">Перетаскивай полотно. Масштаб меняется двумя пальцами или колёсиком.</p>
+    <div class="tools" aria-label="Управление полотном">
+      <button id="minus" aria-label="Уменьшить масштаб">−</button>
+      <button id="plus" aria-label="Увеличить масштаб">+</button>
+      <button id="overview">Все работы</button>
+      <button id="reset">К фото</button>
+    </div>
+  </div>
+</section>
+</main>
+<dialog id="slide-viewer" aria-label="Презентация «Социальный календарь»">
+  <img alt="">
+  <div class="slide-controls">
+    <button type="button" data-slide="previous" aria-label="Предыдущий слайд">↑</button>
+    <output aria-live="polite"></output>
+    <button type="button" data-slide="next" aria-label="Следующий слайд">↓</button>
+    <form method="dialog"><button>Закрыть</button></form>
+  </div>
+</dialog>
+</body>
+</html>
